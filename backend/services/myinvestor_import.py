@@ -60,7 +60,7 @@ COLUMN_MAP = {
 
 # Para distinguir un export de movimientos de uno de posiciones.
 TX_TYPE_BUY = {"compra", "suscripcion", "suscripción", "aportacion", "aportación", "buy", "subscription", "traspaso entrada"}
-TX_TYPE_SELL = {"venta", "reembolso", "buy", "sell", "redemption", "traspaso salida"}
+TX_TYPE_SELL = {"venta", "reembolso", "sell", "redemption", "traspaso salida"}
 TX_TYPE_DIV = {"dividendo", "dividend", "cupon", "cupón", "reparto"}
 
 
