@@ -159,3 +159,12 @@ para conectar el backend desde [pro.openbb.co](https://pro.openbb.co).
   varias rutas antes de rendirse (no asumas que un endpoint es estable).
 
 MIT License.
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+CI (`.github/workflows/ci.yml`) ejecuta los tests del backend y el build del frontend en cada PR.
